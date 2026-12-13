@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FreeCell</string>
+    <string name="new_game">New</string>
+    <string name="undo">Undo</string>
+    <string name="auto">Auto</string>
+    <string name="game_number">Game #%1$d</string>
+    <string name="new_game_confirm">Start a new game?</string>
+    <string name="yes">Yes</string>
+    <string name="cancel">Cancel</string>
+    <string name="you_won">You won game #%1$d! 🎉</string>
+    <string name="play_again">Play again</string>
+    <string name="close">Close</string>
+</resources>
